@@ -1,0 +1,7 @@
+streamlit
+pydantic
+google-genai
+python-docx
+python-dotenv
+pandas
+markitdown[all]
